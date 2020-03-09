@@ -8,4 +8,4 @@ The current grbl releases other than [grblHAL](https://github.com/terjeio/grblHA
 
 * Rendering of large gcode programs take a long time.
 
-On todo list for fix. A better library has to be used, until then the _3D View_ tab can be disabled in the configuration file if this is a problem.
+On todo list for fix. A better library has to be used, until then the _3D View_ tab can be disabled in the configuration file if this is a problem. **Fixed in the** [latest release](https://github.com/terjeio/Grbl-GCode-Sender/releases).
