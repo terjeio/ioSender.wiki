@@ -1,6 +1,8 @@
-Currently I am building using Visual Studio 2015 and .NET 4.5.2. There are dependencies to the three following libraries:
+Currently I am building using Visual Studio 2015 and .NET 4.5.2. There are dependencies to the four following libraries:
 
 [Helix 3D toolkit](https://github.com/helix-toolkit) - for 3d toolpath rendering (required)
+
+[Vector3 library](https://github.com/dickiepotter/Vector) - for some 3d calculations (required)
 
 [AForge libraries](http://www.aforgenet.com/framework/downloads.html) - for camera control (optional)
 

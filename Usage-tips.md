@@ -7,3 +7,15 @@ Keyboard shortcuts:
 Use `<Space bar>` for feed hold.  
 Use `<Alt>`+`<R>` for cycle start.  
 Use `<Alt>`+`<S>` for stop.  
+
+The [Vectric Direct Output](https://github.com/terjeio/Grbl-GCode-Sender/wiki/Vectric-Direct-Output) functionality can be used to load GCode programs into the sender when double-clicking on the file in Explorer.
+To do that associate the filetype with `AppLaunch.exe` in the installation folder.
+The easiest way to do that is double-clicking on a GCode file that is not associated with any program and follow this procedure:
+
+![File associate 1](images/assoc1.png)
+
+![File associate 1](images/assoc2.png)
+
+Select _Browse..._, navigate to the installation folder and select `AppLaunch.exe`. Double-clickig the file will now open it in the sender, starting it if not already running.
+
+__Warning!__ Removing the association is [not as easy](https://superuser.com/questions/49615/how-do-you-remove-a-default-program-association-for-file-types-in-windows-7) - do not add this shortcut unless you really want this functionality.

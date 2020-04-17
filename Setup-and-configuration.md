@@ -4,13 +4,9 @@
 
 `<path to file>` is the full path to the configuration file to use, default is to use `App.config` in the application folder. If the configuration file does not exist it will be created on first startup.
 
-<br>
-
-`-language <language>`  
+`-language <language>`
 
 `<language>` is the language to use for Grbl settings and error mapping files. Default is `en_US`. Currently no other languages are supported.
-
-<br>
 
 `-port <port>`
 
@@ -27,8 +23,6 @@ The third is number of data bits and the fourth is number of stop bits.
 `10.0.0.70:23` - connect to telnet port `23` at IP `10.0.0.70`.
 
 `ws://10.0.0.70:80` - connect to websocket port `80` at IP `10.0.0.70`.
-
-<br>
 
 `-selectport`
 
