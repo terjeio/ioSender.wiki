@@ -31,5 +31,3 @@ Select port to connect to on startup - currently only serial ports can be select
 ### Configuration file:
 
 If not specified on the command line the configuration file `App.config` can be found in the application folder. This is a xml-file containing a number of configuration options for camera, gcode viewer, lathe mode and port to use for streaming.  
-
-A UI for editing these is on the todo list.
