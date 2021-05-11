@@ -14,6 +14,15 @@ Jogging is via the cursor and `<Page Up>` and `<Page Down>` keys. Use `<Shift>` 
 N-key rollower support is enabled meaning that all axes can be jogged simultaneously. Note that not all keyboards allows this, e.g. my laptop keyboard is limited to 2-key rollover.
 ***
 
+#### 3D Viewer:
+
+Mouse wheel for zoom, zoom center at mouse pointer.
+
+Right button click + drag for 3D rotate.
+
+`<Shift>` + right button click + drag for panning.
+***
+
 #### Keyboard shortcuts:
 
 `<Space bar>` for feed hold.  
