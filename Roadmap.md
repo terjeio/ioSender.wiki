@@ -1,8 +1,12 @@
-Roadmap/ideas for development after production release, in no particular order:
+Roadmap/ideas for development, in no particular order:
 
-- [ ] 3D viewer - change color of machined paths. User selectable colors for rendering.
+A edge version with work in progress changes can found [here](http://www.io-engineering.com/downloads).
 
-- [ ] Probing - add tab for rotation probing, with gcode transform. In progress and available in edge version found [here](http://www.io-engineering.com/downloads).
+- [ ] 3D viewer - change color of machined paths. Work in progress, problematic with large files and sync with executing motion.
+
+- [ ] User selectable colors for rendering. Work in progress.
+
+- [ ] Probing - add tab for rotation probing, with gcode transform. Work in progress.
 
 - [x] DRO - add machine position. Added as flyout.
 
@@ -24,7 +28,9 @@ Roadmap/ideas for development after production release, in no particular order:
 
 - [ ] GCode parser - add scripting with variables and expressions.
 
+- [ ] GCode editor.
+
 - [ ] Documentation...
 
 ---
-2021-05-11
+2021-05-16

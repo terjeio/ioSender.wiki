@@ -65,7 +65,7 @@ The easiest way to do that is double-clicking on a GCode file that is not associ
 
 ![File associate 1](images/assoc2.png)
 
-Select _Browse..._, navigate to the installation folder and select `AppLaunch.exe`. Double-clickig the file will now open it in the sender, starting it if not already running.
+Select _Browse..._, navigate to the installation folder and select `AppLaunch.exe`. Double-clicking the file will now open it in the sender, starting it if not already running.
 
 __Warning!__ Removing the association is [not as easy](https://superuser.com/questions/49615/how-do-you-remove-a-default-program-association-for-file-types-in-windows-7) - do not add this shortcut unless you really want this functionality.
 
