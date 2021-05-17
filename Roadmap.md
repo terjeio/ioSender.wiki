@@ -4,9 +4,9 @@ A edge version with work in progress changes can found [here](http://www.io-engi
 
 - [ ] 3D viewer - change color of machined paths. Work in progress, problematic with large files and sync with executing motion.
 
-- [ ] User selectable colors for rendering. Work in progress.
+- [x] User selectable colors for rendering.
 
-- [ ] Probing - add tab for rotation probing, with gcode transform. Work in progress.
+- [x] Probing - add tab for rotation probing, with gcode transform.
 
 - [x] DRO - add machine position. Added as flyout.
 
@@ -22,7 +22,7 @@ A edge version with work in progress changes can found [here](http://www.io-engi
 
 - [ ] UI - add localization.
 
-- [ ] Startup - allow specification of network address/protocol to connect to/with in dialog.
+- [x] Startup - allow specification of network address/protocol to connect to/with in dialog.
 
 - [ ] Camera - improve layout, add to central tab hosted in _Grbl_ tab?
 
@@ -33,4 +33,4 @@ A edge version with work in progress changes can found [here](http://www.io-engi
 - [ ] Documentation...
 
 ---
-2021-05-16
+2021-05-17
