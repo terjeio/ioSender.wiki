@@ -1,4 +1,8 @@
+Download a executable from [here](https://github.com/terjeio/ioSender/releases) or if you want to try a bleeding edge version - from [here](http://www.io-engineering.com/downloads) .
+
 ### Optional command line parameters:
+
+The executable is named _ioSender.exe_, create a shortcut to that and add one or more of the follwing command line parameters to alter the default startup hehaviour.
 
 `-inifile <path to file>`
 
@@ -31,3 +35,6 @@ Select port to connect to on startup - currently only serial ports can be select
 ### Configuration file:
 
 If not specified on the command line the configuration file `App.config` can be found in the application folder. This is a xml-file containing a number of configuration options for camera, gcode viewer, lathe mode and port to use for streaming.  
+
+---
+2021-07-07
