@@ -20,7 +20,7 @@ A edge version with work in progress changes can found [here](http://www.io-engi
 
 - [x] UI - save current size and position and restore on startup.
 
-- [ ] UI - add localization.
+- [ ] UI - add localization. Partly implemented.
 
 - [x] Startup - allow specification of network address/protocol to connect to/with in dialog.
 
@@ -33,4 +33,4 @@ A edge version with work in progress changes can found [here](http://www.io-engi
 - [ ] Documentation...
 
 ---
-2021-05-17
+2021-10-26
