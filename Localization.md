@@ -34,6 +34,10 @@ The translated text is the last column in this file, be sure to not alter any ot
 When finished either create a pull request or create an issue with the translated file as an attachment.  
 I will then create an [edge version](http://www.io-engineering.com/downloads) for verification and when verified incorporate it in the next release.
 
+#### Discussion
+
+[This discussion](https://github.com/terjeio/ioSender/discussions/140) should be used by those who want to participate in the translation effort.
+
 #### Notes
 
 Some text strings are either loaded from files or from the controller, this applies to alarm and error messages and all the the text in the _Settings: Grbl_ tab.  
