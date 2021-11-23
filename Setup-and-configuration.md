@@ -39,7 +39,7 @@ The third is number of data bits and the fourth is number of stop bits.
 
 `-selectport`
 
-Select port to connect to on startup - currently only serial ports can be selected. Cannot be used in combination with `-port`.
+Always open port selection dialog on startup. Cannot be used in combination with `-port`.
 
 ### Configuration file:
 
