@@ -16,6 +16,11 @@ The executable is named _ioSender.exe_, create a shortcut to that and add one or
 
 `<language>` is the language to use for Grbl settings and error mapping files. Default is `en_US`. Currently no other languages are supported. Deprecated.
 
+`-islegacy`
+
+If the controller is not grblHAL and the reported build date from a `$I` command is >= `20200716` it may fool the sender into running in grblHAL mode causing issues.  
+Use this parameter to force legacy Grbl mode. Available from release 2.0.36.
+
 `-port <port>`
 
 `<port>` specifies which port to connect to on startup, some examples:
@@ -41,4 +46,4 @@ Select port to connect to on startup - currently only serial ports can be select
 If not specified on the command line the configuration file `App.config` can be found in the application folder. This is a xml-file containing a number of configuration options for camera, gcode viewer, lathe mode and port to use for streaming.  
 
 ---
-2021-10-26
+2021-11-23
