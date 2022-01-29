@@ -8,6 +8,13 @@ The executable is named _ioSender.exe_, create a shortcut to that and add one or
 
 `<path to file>` is the full path to the configuration file to use, default is to use `App.config` in the application folder. If the configuration file does not exist it will be created on first startup.
 
+`-jogmode <mode>`
+
+`<mode>` is the jogmode to use:  
+`0` - UI jog panel/jog flyout jogging, cursor key jogging uses feed rate and step size from the jog UI.  
+`1` - continuous cursor key jogging, feed rates and distances are from configuration in _App: Settings_. UI jog panel/jog flyout is hidden.  
+`2` - continuous cursor key jogging, feed rates and distances are from configuration in _App: Settings_. UI jog panel/jog flyout is shown and can be used.
+
 `-locale <locale>`
 
 `<locale>` is the locale/language to use for the UI. Default is read from the OS on startup and can be overridden by this parameter. If the OS locale is not supported `en-US` is used.
@@ -46,4 +53,4 @@ Always open port selection dialog on startup. Cannot be used in combination with
 If not specified on the command line the configuration file `App.config` can be found in the application folder. This is a xml-file containing a number of configuration options for camera, gcode viewer, lathe mode and port to use for streaming.  
 
 ---
-2021-11-23
+2021-12-25
