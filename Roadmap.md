@@ -30,7 +30,9 @@ A edge version with work in progress changes can found [here](http://www.io-engi
 
 - [ ] GCode editor.
 
+- [ ] Allow show/hide of toolpaths for different tools, plus add option for coloring them differently?
+
 - [ ] Documentation...
 
 ---
-2021-10-26
+2022-09-17
