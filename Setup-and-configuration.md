@@ -13,7 +13,8 @@ The executable is named _ioSender.exe_, create a shortcut to that and add one or
 `<mode>` is the jogmode to use:  
 `0` - UI jog panel/jog flyout jogging, cursor key jogging uses feed rate and step size from the jog UI.  
 `1` - continuous cursor key jogging, feed rates and distances are from configuration in _App: Settings_. UI jog panel/jog flyout is hidden.  
-`2` - continuous cursor key jogging, feed rates and distances are from configuration in _App: Settings_. UI jog panel/jog flyout is shown and can be used.
+`2` - continuous cursor key jogging, feed rates and distances are from configuration in _App: Settings_. UI jog panel/jog flyout is shown and can be used.  
+_NOTE:_ If a keypad plugin is active in the controller then feed rates and distances are inherited from the controller settings in _Grbl: Settings_ and the _App: Settings_ for keyboard jogging is not shown.
 
 `-locale <locale>`
 
@@ -53,4 +54,4 @@ Always open port selection dialog on startup. Cannot be used in combination with
 If not specified on the command line the configuration file `App.config` can be found in the application folder. This is a xml-file containing a number of configuration options for camera, gcode viewer, lathe mode and port to use for streaming.  
 
 ---
-2021-12-25
+2023-07-19
