@@ -9,7 +9,8 @@ Excellon files will be converted to `G81` canned cycle for drilling movements, t
 
 #### Jogging:
 
-Jogging is via the cursor and `<Page Up>` and `<Page Down>` keys or the UI jog panel if enabled.
+Jogging is via the cursor and `<Page Up>` and `<Page Down>` keys or the UI jog panel if enabled.  
+If A-axis is enabled it can be jogged by the `<Home>` and `<End>` keys.
 
 `<Ctrl>`+`<Keypad 0>` for selecting jog panel step size 1 \(shortest\). <sup>*</sup>   
 `<Ctrl>`+`<Keypad 1>` for selecting jog panel step size 2. <sup>*</sup>  
@@ -100,4 +101,4 @@ Select _Browse..._, navigate to the installation folder and select `AppLaunch.ex
 __Warning!__ Removing the association is [not as easy](https://superuser.com/questions/49615/how-do-you-remove-a-default-program-association-for-file-types-in-windows-7) - do not add this shortcut unless you really want this functionality.
 
 ---
-2021-12-25
+2025-02-17
